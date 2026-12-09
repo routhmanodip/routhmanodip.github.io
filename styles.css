@@ -429,7 +429,7 @@ a:hover { text-decoration: underline; }
 }
 .self-author { color: inherit; }
 .research-topic .pub-empty { color: var(--text-soft); font-style: italic; }
-.pub-badge { font-family: var(--sans); font-size: 0.85rem; color: var(--accent); }
+.pub-badge { font-family: var(--sans); font-size: inherit; color: var(--accent); }
 .pub a:hover { text-decoration: underline; }
 
 /* =========================================================
