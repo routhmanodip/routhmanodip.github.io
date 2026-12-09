@@ -280,7 +280,8 @@ a:hover { text-decoration: underline; }
   font-size: 1.1rem;
   margin: 0;
 }
-.news-list { list-style: none; }
+.news-list { list-style: disc; padding-left: 1.3rem; }
+.news-list li::marker { color: var(--accent); }
 .news-list li { color: var(--text-soft); font-size: 1rem; margin-bottom: 0.3rem; }
 .news-tag {
   display: inline-block;
