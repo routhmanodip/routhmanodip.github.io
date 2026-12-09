@@ -320,7 +320,15 @@ a:hover { text-decoration: underline; }
 /* Toggle bullet inside a topic list: the item's own arrow rotates when opened */
 .topic-list li.toggle-item { padding-left: 0; }
 .topic-list li.toggle-item::before { content: none; }
-.toggle-item > details > summary {
+
+/* Resources page: number the items in each list (1. 2. 3. ...), restarting per list */
+#resources .topic-list { counter-reset: res-item; }
+#resources .topic-list > li { counter-increment: res-item; padding-left: 1.8rem; }
+#resources .topic-list > li::before {
+  content: counter(res-item) ".";
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}.toggle-item > details > summary {
   list-style: none;
   cursor: pointer;
   position: relative;
