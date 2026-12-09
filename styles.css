@@ -616,3 +616,6 @@ a:hover { text-decoration: underline; }
   cursor: pointer;
 }
 .lock-error { color: var(--accent); font-size: 0.85rem; margin-top: 0.8rem; }
+
+/* Outcome page: [Talk] / [Poster] / [Workshop] / [Conference] tag after an event's venue line */
+.event-tag { color: var(--accent); font-weight: 700; white-space: nowrap; }
