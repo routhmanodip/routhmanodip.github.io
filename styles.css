@@ -508,6 +508,8 @@ a:hover { text-decoration: underline; }
   text-align: center;
 }
 .copyright { color: var(--text-soft); font-size: 0.85rem; }
+.footer-quiet { color: inherit; opacity: 0.35; text-decoration: none; font-size: 0.75rem; }
+.footer-quiet:hover { opacity: 0.8; }
 
 /* =========================================================
    Responsive
